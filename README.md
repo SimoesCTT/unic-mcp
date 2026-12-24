@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/unic-mcp -->
+
 # UniC MCP
 
 MCP server: compile and run UniC programs from AI agents.
